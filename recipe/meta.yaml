@@ -3,7 +3,7 @@
 
 package:
   name: r-rpmg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c413de3c126bc377fe31a948887d27f404a9637c57fe0e07b087d5509cb99f11
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
